@@ -1,0 +1,11 @@
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\bin\Debug\Practico_5.exe.config
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\bin\Debug\Practico_5.exe
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\bin\Debug\Practico_5.pdb
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.csproj.AssemblyReference.cache
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.Form1.resources
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.Properties.Resources.resources
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.csproj.GenerateResource.cache
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.csproj.CoreCompileInputs.cache
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.exe
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.pdb
+C:\Users\Jonii\source\repos\Practico_5\Practico_5\obj\Debug\Practico_5.exe.config
